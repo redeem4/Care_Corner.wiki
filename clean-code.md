@@ -1,0 +1,2 @@
+- [Naming Conventions](https://dev.to/danialmalik/a-beginner-s-guide-to-clean-code-part1-naming-conventions-139l)
+- [Functions](https://dev.to/danialmalik/a-brief-guide-to-clean-code-functions-104h)
