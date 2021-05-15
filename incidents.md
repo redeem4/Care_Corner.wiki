@@ -14,7 +14,7 @@ If the User responds **"No"** no Incident will be created and any associated aud
 ## Accessing/Managing Previous Incidents
 Access to previous Incidents is located on the Reporting Assistance screen which can be accessed from the [Main Menu.](main-menu-screen) 
 
-![reportingassistancehompage](https://git-community.cs.odu.edu/ewebb/Care_Corner/-/wikis/uploads/a97aa50643caade4c94f0900b4a5b68b/reportingassistancehompage.PNG)
+<img src="https://git-community.cs.odu.edu/ewebb/Care_Corner/-/wikis/uploads/a97aa50643caade4c94f0900b4a5b68b/reportingassistancehompage.PNG"> 
 
 ![incidents](https://git-community.cs.odu.edu/ewebb/Care_Corner/-/wikis/uploads/0d5229d0e8810f998a4731ebbf7599f8/incidents.PNG)
   
